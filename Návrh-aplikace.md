@@ -44,7 +44,7 @@ Soubor by mohl vypadat následovně:
                 </preorders>
             </soup>
             <mainDish>
-                <variant vid="1">
+                <variant>
                     <name>Svíčková</name>
                     <allergens>1,6</allergens>
                     <costPrice>45</costPrice>
@@ -54,7 +54,7 @@ Soubor by mohl vypadat následovně:
                         <customer cid="2"/>
                     </preorders>
                 </variant>
-                <variant vid="2">
+                <variant>
                     <name>Salát s lososem</name>
                     <allergens>3,4</allergens>
                     <costPrice>42</costPrice>
