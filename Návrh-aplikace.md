@@ -83,7 +83,7 @@ Soubor by mohl vypadat následovně:
         ...
     </dailymenu>
 
-#XML pro zákazníky
+### XML pro zákazníky
 Zákazníky si budeme uchovávat ve svém vlastním XML. Kdybychom chtěli v budoucnu aplikaci rozšířit o možnost registrace, nemůžeme si dovolit ukládat zákazníky do stejného soubor jako denní menu.
 
     <customers>
