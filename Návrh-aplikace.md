@@ -96,7 +96,7 @@ Zákazníky si budeme uchovávat ve svém vlastním XML. Kdybychom chtěli v bud
             <phone>+420 608 135 456</phone>
         </customer>
         ...                
-    </preorders>
+    </customers>
 
 ## Implementace
 Aplikaci naimplementujeme pomocí frameworku [Spark](http://sparkjava.com/). Na frontendovou část využijeme knihovny [jQuery](https://jquery.com/) a [Bootstrap](http://getbootstrap.com/). 
