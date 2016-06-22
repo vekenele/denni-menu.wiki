@@ -7,7 +7,7 @@
     * U předobjednávky jídla je návštěvník povinen zadat své jméno a telefonní číslo.
     * Kompletní týdenní menu si může také stáhnout a vytisknout.
 * **Role administrátora**
-    * Má možnost nahrát textový soubor předepsaného formátu, který bude importovat data do XML souboru denního menu (musí být validní proti XML Schema).
+    * Má možnost nahrát textový [soubor předepsaného formátu](https://github.com/vekenele/denni-menu/wiki/Import-menu), který bude importovat data do XML souboru denního menu (musí být validní proti XML Schema).
     * Menu lze přidat z administrace také prostřednictvím formuláře. Může jej rovněž upravovat nebo kompletně smazat.
     * Má přístup do sekce předobjednávek, kde u daných jídel vidí seznamy zákazníků, kteří o pokrm mají zájem. Tento výstup si může pro své potřeby vytisknout.
     * U jídel uchováváme i cenu nákladů, administrátor má přístup do sekce statistik oblíbenosti a ziskovosti jídel (grafy i hodnoty).
