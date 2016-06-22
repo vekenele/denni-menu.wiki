@@ -55,8 +55,11 @@ Administrátor má možnost nahrát týdenní menu pomocí textového souboru ve
 
     ---------------------------------------------------
 
-Soubor se skládá z pěti bloků, které reprezentují menu pro každý pracovní den v týdnu. Každý blok začíná uvedením dne a data tohoto dne. Tento údaj je ohraničen hvězdičkami a den od data je oddělen středníkem. 
+Soubor se skládá z pěti bloků, které reprezentují menu pro každý pracovní den v týdnu. Každý blok začíná uvedením dne a data tohoto dne. Tento údaj je ohraničen hvězdičkami a den od data je oddělen středníkem. Datum je uvedené ve formátu `YYYY-MM-DD`.
 
 Na dalším řádku se zapisuje nabídka předkrmů. Řádek musí začínat značkou `[appetizer]` a končit značkou `[/appetizer]`. Mezi tyto značky se zapisuje nabídka předkrmů pro daný den. Formát je následující: `Název první varianty;alergeny oddělené čárkou;náklady;prodejní cena*Název druhé varianty...`. Je tedy zřejmé, že jednotlivé varianty předkrmů jsou od sebe oddělené * (hvězdičkou).
 
 Na další řádky se zapisují obdobně ostatní prvky menu. Postupně je to nabídka polévek, dezertů a hlavních jídel. Formát zápisu je obdobný zápisu předkrmu. Zápis se liší pouze úvodními značkami, jejichž názvy odpovídají uváděnému prvku menu. 
+
+Důležité je, aby bloky, reprezentující menu pro daný den, byly odděleny pomocí řádku s pomlčkami. 
+Při tvorbě menu doporučujeme vycházet z výše uvedeného vzorového menu.
