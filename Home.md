@@ -6,5 +6,4 @@ Vytvořte webovou aplikaci pro správu denního menu restaurace, s možností p�
 ## Členové týmu
 1. David Věžník, UČO: 448522
 2. Jiří Ketner, UČO: 454920
-3. Miroslav Lehotský, UČO: 422548
-4. Peter Neupauer, UČO: 433776
+3. Peter Neupauer, UČO: 433776
