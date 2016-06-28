@@ -4,6 +4,6 @@ Vytvořte webovou aplikaci pro správu denního menu restaurace, s možností p�
 
 
 ## Členové týmu
-1. David Věžník, UČO: 448522 //[Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/veznik_docbook.pdf)
-2. Jiří Ketner, UČO: 454920 //[Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/ketner_docbook.pdf)
-3. Peter Neupauer, UČO: 433776 //[Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/neupauer_docbook.pdf)
+1. David Věžník, UČO: 448522, [Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/veznik_docbook.pdf)
+2. Jiří Ketner, UČO: 454920, [Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/ketner_docbook.pdf)
+3. Peter Neupauer, UČO: 433776, [Závěrečná zpráva](https://github.com/vekenele/denni-menu/raw/master/zaverecne-zpravy/pdf/neupauer_docbook.pdf)
